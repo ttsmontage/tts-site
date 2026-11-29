@@ -445,3 +445,17 @@ body:before{
 @media (max-width: 800px) {
   .hero-art { height: 340px; }
 }
+
+/* Project case studies */
+.project-studies { margin-top: 86px; }
+.project-study-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.project-study { padding:26px; border:1px solid #343432; border-radius:14px; background:linear-gradient(145deg,#1b1b1a,#121212); }
+.project-study-top { display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--muted); font:10px 'DM Mono',monospace; letter-spacing:.08em; }
+.project-study-type { color:#e7a1bd; }
+.project-study h3 { margin:22px 0 10px; font-size:clamp(20px,2.1vw,27px); line-height:1.15; }
+.project-study-lead { color:#e3e0dc; font-size:14px; line-height:1.7; max-width:620px; }
+.project-study-body { margin-top:22px; padding-top:18px; border-top:1px solid #343432; display:grid; gap:14px; }
+.project-study-body p { margin:0; color:var(--muted); font-size:12px; line-height:1.8; }
+.project-study-body strong { display:inline-block; margin-bottom:4px; color:#f2f0ec; font-size:11px; }
+.project-study-disclaimer { margin:18px 0 0; padding-top:14px; border-top:1px solid #343432; color:#b9a2ad; font-size:11px; line-height:1.6; }
+@media(max-width:800px) { .project-study-grid { grid-template-columns:1fr; } .project-study { padding:22px; } .project-study-top { flex-wrap:wrap; } }
