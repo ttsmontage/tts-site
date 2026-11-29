@@ -510,3 +510,49 @@ body:before{
   .project-study-media.horizontal { width:100%; max-height:none; }
   .project-study-copy h3 { font-size:23px; }
 }
+
+
+/* Carousels intégrés aux fiches projets : laisser le format vertical déterminer la hauteur */
+.project-study-media.project-study-carousel {
+  aspect-ratio:auto;
+  max-height:none;
+  width:100%;
+  max-width:380px;
+  justify-self:center;
+  align-self:center;
+  overflow:visible;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+}
+.project-study-carousel .format-heading {
+  width:100%;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+}
+.project-study-carousel .format-heading h3 {
+  margin:0;
+  font-size:18px;
+  letter-spacing:-.4px;
+}
+.project-study-carousel .format-heading p { font-size:10px; }
+.project-study-carousel .carousel-controls { gap:7px; }
+.project-study-carousel .carousel-controls button {
+  width:32px;
+  height:32px;
+}
+.project-study-carousel .carousel-count { min-width:42px; }
+.project-study-carousel .format-carousel { width:100%; }
+.project-study-carousel .carousel-slide { width:min(100%,250px); }
+.project-study-carousel .carousel-viewport { padding-bottom:18px; }
+.project-study-carousel .video-frame.vertical {
+  width:min(100%,250px);
+}
+.project-study-carousel .slide-caption { width:min(100%,250px); }
+@media(max-width:800px) {
+  .project-study-media.project-study-carousel {
+    width:min(100%,380px);
+    max-height:none;
+  }
+}
