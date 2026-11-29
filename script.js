@@ -13,7 +13,7 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 document.querySelectorAll('[data-carousel]').forEach(carousel => {
   const track = carousel.querySelector('.carousel-track');
   const slides = Array.from(track.children);
-  const group = carousel.closest('.format-group');
+  const group = carousel.closest('.format-group, .project-study-carousel');
   const previous = group.querySelector('.carousel-prev');
   const next = group.querySelector('.carousel-next');
   const count = group.querySelector('.carousel-count');
